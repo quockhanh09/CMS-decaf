@@ -1,0 +1,44 @@
+:root {
+  --text: #1b2433;
+  --muted: #64748b;
+  --bg: #f3f5f9;
+  --border: #dce3ee;
+  --brand: #1352b5;
+  --brand-dark: #0c3982;
+  --danger: #b42318;
+  --sans: 'Be Vietnam Pro', 'Segoe UI', Arial, system-ui, sans-serif;
+
+  font: 14px/1.5 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100svh;
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
